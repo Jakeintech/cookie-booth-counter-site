@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jakeintech.github.io/cookie-booth-counter-site/sitemap.xml

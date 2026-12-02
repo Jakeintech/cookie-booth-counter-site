@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cookie Booth Counter, tally, cash box and shift split for iPhone</title>
+<meta name="description" content="An iPhone app for adult troop volunteers running a cookie booth. Tally sales with one big tap per variety, then check the boxes, the cash box and the shift split before you pack up. No login, works with no signal, data stays on the device.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F5F0E6">
+<!-- appmeta: on launch day, add <meta name="apple-itunes-app" content="app-id=APP_ID"> here and on every page -->
+<link rel="canonical" href="https://jakeintech.github.io/cookie-booth-counter-site/">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cookie Booth Counter">
+<meta property="og:title" content="Cookie Booth Counter">
+<meta property="og:description" content="Tally, cash box and shift split. One big tap per variety during the booth, then the boxes, the cash and the credit split add up before you pack the table.">
+<meta property="og:url" content="https://jakeintech.github.io/cookie-booth-counter-site/">
+<!-- og:image slot: add assets/og.png (1200 x 630), then og:image, og:image:width/height/alt and twitter:image here and on every page -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cookie Booth Counter">
+<meta name="twitter:description" content="Tally, cash box and shift split for cookie booth volunteers. On iPhone.">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Cookie Booth Counter",
+  "description": "Tally, cash box and shift split for adult troop volunteers running a cookie booth.",
+  "operatingSystem": "iOS 26 or later",
+  "applicationCategory": "BusinessApplication",
+  "url": "https://jakeintech.github.io/cookie-booth-counter-site/",
+  "author": { "@type": "Person", "name": "Jake Williams" }
+}
+</script>
+</head>
+<body><div class="wrap">
+<header><img class="mark" src="assets/icon.svg" width="64" height="64" alt="Cookie Booth Counter">
+<p class="eyebrow">Tally, cash box &amp; shift split</p>
+<h1>The booth is over. Does it add up?</h1>
+<p class="lede">Cookie Booth Counter is an iPhone app for the adult running the booth table. One big tap per variety while you sell, and three quick checks when you pack up, so the boxes, the cash box and the credit split all agree before anyone goes home.</p>
+<div class="status">
+  <!-- store-cta: on launch day, replace the span below with the App Store link, e.g. <a class="soon" href="https://apps.apple.com/app/idAPP_ID">Download on the App Store</a>. No app id exists yet. -->
+  <span class="soon">Coming to the App Store</span>
+</div>
+<p class="fine">For iPhone, iOS 26 or later. Free for two booths. No login.</p>
+</header>
+
+<!-- screenshots slot: no captures yet. When there are real ones, add a .shots block here
+     (see flood-window-site for the three-up pattern) with one alt text per screen. -->
+
+<h2>During the booth</h2>
+<p>Every variety gets its own big tap target, sized for a cold thumb and a line of customers. Tap once per box. A customer buying three kinds is one cart, not three sales.</p>
+<p>Tag each sale with how it was paid: <strong>cash</strong>, <strong>check</strong>, <strong>card reader</strong> or <strong>online payment</strong>. That tag is what makes the cash box check possible later.</p>
+<p>With Troop Pro, a Live Activity on the Lock Screen keeps the booth in view while it runs, so you are not unlocking the phone between customers.</p>
+
+<h2>When the booth closes</h2>
+<ol class="steps">
+  <li><b>Count the boxes.</b>Enter the starting and ending box count for each variety. The app compares what left the table with what you tallied, and flags any variety where the two disagree.</li>
+  <li><b>Check the cash box.</b>Starting float plus cash sales is what should be in the box. Count what is actually there, and the app shows whether you are even, over or short.</li>
+  <li><b>Split the credit.</b>Boxes sold are shared across the sellers on shift, equally or by minutes on shift, and laid out ready to type into the council's official system.</li>
+</ol>
+
+<h2>A split that always adds up</h2>
+<p>Whole boxes don't divide evenly. The split uses the largest-remainder method, so the per-seller numbers always add up to exactly the boxes sold. No box lost to rounding, no box invented. For example, 37 boxes split by minutes on shift:</p>
+<div class="split" role="table" aria-label="Example split of 37 boxes by minutes on shift">
+  <div class="split-row" role="row"><span role="cell">Seller A, 120 minutes</span><b role="cell">11</b></div>
+  <div class="split-row" role="row"><span role="cell">Seller B, 120 minutes</span><b role="cell">11</b></div>
+  <div class="split-row" role="row"><span role="cell">Seller C, 90 minutes</span><b role="cell">9</b></div>
+  <div class="split-row" role="row"><span role="cell">Seller D, 60 minutes</span><b role="cell">6</b></div>
+  <div class="split-row total" role="row"><span role="cell">Total</span><b role="cell">37</b></div>
+</div>
+
+<h2>Then send the recap</h2>
+<p>The app makes a recap of the booth, as an image or a PDF, ready to drop into the troop group chat. It goes only where you choose to share it.</p>
+
+<div class="figures">
+  <div class="figure"><b>0</b><span>Logins</span></div>
+  <div class="figure"><b>0</b><span>Bars of signal needed</span></div>
+  <div class="figure"><b class="accent">1</b><span>Phone, where it all stays</span></div>
+</div>
+
+<h2>What it will never do</h2>
+<table>
+<tr><th>Never touches money</th><td>The optional "Pay here" screen shows a QR image your troop adds itself. The app never takes, holds or moves money.</td></tr>
+<tr><th>Never needs a signal</th><td>Parking lots and store entrances have bad reception. Everything works offline.</td></tr>
+<tr><th>Never asks for an account</th><td>No login, no sign-up, no email address.</td></tr>
+<tr><th>Never sends your data anywhere</th><td>Sellers are entered by first name only, and everything stays on the phone.</td></tr>
+</table>
+
+<h2>Price</h2>
+<p><strong>Free for two booths.</strong> Tally, box count, cash box check and the recap image are all there.</p>
+<p><strong>Troop Pro</strong> is a one-time in-app purchase: unlimited booths, the shift split, the Live Activity and the PDF recap. No subscription and no ads. The App Store shows the price where you live.</p>
+
+<h2>Privacy</h2>
+<p>No accounts, no analytics, no ads, no third-party SDKs and no tracking. The App Store privacy label is expected to read <strong>Data Not Collected</strong>. The developer receives nothing. <a href="privacy-policy.html">Read the privacy policy</a>.</p>
+
+<p>Requires iPhone running iOS 26 or later.</p>
+<nav aria-label="Site"><a href="./" aria-current="page">Home</a><a href="support.html">Support</a><a href="privacy-policy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+<footer>
+<p class="disclaimer">For troop volunteers running cookie booths. Not affiliated with or endorsed by Girl Scouts of the USA.</p>
+<p>Cookie Booth Counter is made by Jake Williams. <a href="mailto:info@jakeawilliams.com">info@jakeawilliams.com</a></p>
+<p>&copy; 2026 Jake Williams. Apple, iPhone and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+</footer>
+</div></body></html>
